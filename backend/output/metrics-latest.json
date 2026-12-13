@@ -1,66 +1,66 @@
 {
-  "timestamp": "2026-12-12T21:14:59.412Z",
+  "timestamp": "2026-12-13T20:36:01.233Z",
   "schemaVersion": "2.0.0",
   "metrics": [
     {
       "name": "npm_weekly_ajv",
-      "value": 572727211,
+      "value": 574933890,
       "source": "npm",
       "category": "validator_market_share",
       "description": "Weekly npm downloads — AJV"
     },
     {
       "name": "npm_weekly_jsonschema",
-      "value": 8839386,
+      "value": 8899265,
       "source": "npm",
       "category": "validator_market_share",
       "description": "Weekly npm downloads — jsonschema (npm)"
     },
     {
       "name": "npm_weekly_zod",
-      "value": 477435917,
+      "value": 480598448,
       "source": "npm",
       "category": "validator_market_share",
       "description": "Weekly npm downloads — Zod"
     },
     {
       "name": "npm_weekly_yup",
-      "value": 18115078,
+      "value": 18142343,
       "source": "npm",
       "category": "validator_market_share",
       "description": "Weekly npm downloads — Yup"
     },
     {
       "name": "npm_weekly__cfworker_json-schema",
-      "value": 18634849,
+      "value": 19248921,
       "source": "npm",
       "category": "validator_market_share",
       "description": "Weekly npm downloads — @cfworker/json-schema"
     },
     {
       "name": "npm_weekly_joi",
-      "value": 35959047,
+      "value": 36120809,
       "source": "npm",
       "category": "validator_market_share",
       "description": "Weekly npm downloads — Joi"
     },
     {
       "name": "pypi_weekly_jsonschema",
-      "value": 185277133,
+      "value": 185607415,
       "source": "pypi",
       "category": "cross_language_adoption",
       "description": "Weekly PyPI downloads — jsonschema (PyPI)"
     },
     {
       "name": "pypi_weekly_pydantic",
-      "value": 310570233,
+      "value": 309901837,
       "source": "pypi",
       "category": "cross_language_adoption",
       "description": "Weekly PyPI downloads — Pydantic"
     },
     {
       "name": "pypi_weekly_fastjsonschema",
-      "value": 32922622,
+      "value": 33839604,
       "source": "pypi",
       "category": "cross_language_adoption",
       "description": "Weekly PyPI downloads — fastjsonschema (PyPI)"
@@ -68,9 +68,9 @@
     {
       "name": "github_stats_json_schema_spec",
       "value": {
-        "stars": 5254,
+        "stars": 5251,
         "openIssues": 79,
-        "forks": 486,
+        "forks": 485,
         "watchers": 105
       },
       "source": "github",
@@ -81,7 +81,7 @@
       "name": "github_stats_JSON_Schema_Test_Suite",
       "value": {
         "stars": 760,
-        "openIssues": 78,
+        "openIssues": 84,
         "forks": 350,
         "watchers": 40
       },
@@ -92,9 +92,9 @@
     {
       "name": "github_stats_ajv",
       "value": {
-        "stars": 14902,
-        "openIssues": 422,
-        "forks": 1083,
+        "stars": 14901,
+        "openIssues": 423,
+        "forks": 1082,
         "watchers": 108
       },
       "source": "github",
@@ -103,7 +103,7 @@
     },
     {
       "name": "github_topic_json_schema",
-      "value": 5944,
+      "value": 5968,
       "source": "github",
       "category": "community_health",
       "description": "GitHub repos tagged with topic \"json-schema\""
@@ -139,10 +139,6 @@
     {
       "name": "ajv_30day_trend",
       "value": [
-        {
-          "downloads": 92268957,
-          "day": "2026-11-12"
-        },
         {
           "downloads": 84339757,
           "day": "2026-11-13"
@@ -258,6 +254,10 @@
         {
           "downloads": 88416769,
           "day": "2026-12-11"
+        },
+        {
+          "downloads": 50571150,
+          "day": "2026-12-12"
         }
       ],
       "source": "npm",
@@ -267,10 +267,6 @@
     {
       "name": "zod_30day_trend",
       "value": [
-        {
-          "downloads": 78083791,
-          "day": "2026-11-12"
-        },
         {
           "downloads": 72535132,
           "day": "2026-11-13"
@@ -386,6 +382,10 @@
         {
           "downloads": 73207776,
           "day": "2026-12-11"
+        },
+        {
+          "downloads": 48035347,
+          "day": "2026-12-12"
         }
       ],
       "source": "npm",

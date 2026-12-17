@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T16:28:49.702Z",
+  "timestamp": "2026-12-17T12:04:09.487Z",
   "schemaVersion": "2.0.0",
   "metrics": [
     {
@@ -18,7 +18,7 @@
     },
     {
       "name": "npm_weekly_zod",
-      "value": 504975027,
+      "value": 516091698,
       "source": "npm",
       "category": "validator_market_share",
       "description": "Weekly npm downloads — Zod"
@@ -39,28 +39,28 @@
     },
     {
       "name": "npm_weekly_joi",
-      "value": 36694896,
+      "value": 36775923,
       "source": "npm",
       "category": "validator_market_share",
       "description": "Weekly npm downloads — Joi"
     },
     {
       "name": "pypi_weekly_jsonschema",
-      "value": 185737340,
+      "value": 186458509,
       "source": "pypi",
       "category": "cross_language_adoption",
       "description": "Weekly PyPI downloads — jsonschema (PyPI)"
     },
     {
       "name": "pypi_weekly_pydantic",
-      "value": 307915819,
+      "value": 0,
       "source": "pypi",
       "category": "cross_language_adoption",
       "description": "Weekly PyPI downloads — Pydantic"
     },
     {
       "name": "pypi_weekly_fastjsonschema",
-      "value": 34557188,
+      "value": 34851431,
       "source": "pypi",
       "category": "cross_language_adoption",
       "description": "Weekly PyPI downloads — fastjsonschema (PyPI)"
@@ -68,10 +68,10 @@
     {
       "name": "github_stats_json_schema_spec",
       "value": {
-        "stars": 5255,
-        "openIssues": 87,
-        "forks": 490,
-        "watchers": 105
+        "stars": 5256,
+        "openIssues": 90,
+        "forks": 492,
+        "watchers": 106
       },
       "source": "github",
       "category": "community_health",
@@ -80,8 +80,8 @@
     {
       "name": "github_stats_JSON_Schema_Test_Suite",
       "value": {
-        "stars": 763,
-        "openIssues": 91,
+        "stars": 764,
+        "openIssues": 78,
         "forks": 356,
         "watchers": 40
       },
@@ -92,9 +92,9 @@
     {
       "name": "github_stats_ajv",
       "value": {
-        "stars": 14904,
-        "openIssues": 432,
-        "forks": 1084,
+        "stars": 14901,
+        "openIssues": 433,
+        "forks": 1085,
         "watchers": 108
       },
       "source": "github",
@@ -103,7 +103,7 @@
     },
     {
       "name": "github_topic_json_schema",
-      "value": 6120,
+      "value": 6158,
       "source": "github",
       "category": "community_health",
       "description": "GitHub repos tagged with topic \"json-schema\""
@@ -139,10 +139,6 @@
     {
       "name": "ajv_30day_trend",
       "value": [
-        {
-          "downloads": 90677994,
-          "day": "2026-11-16"
-        },
         {
           "downloads": 95139565,
           "day": "2026-11-17"
@@ -258,6 +254,10 @@
         {
           "downloads": 100579822,
           "day": "2026-12-15"
+        },
+        {
+          "downloads": 99612939,
+          "day": "2026-12-16"
         }
       ],
       "source": "npm",
@@ -267,10 +267,6 @@
     {
       "name": "zod_30day_trend",
       "value": [
-        {
-          "downloads": 75733472,
-          "day": "2026-11-16"
-        },
         {
           "downloads": 79892153,
           "day": "2026-11-17"
@@ -386,6 +382,10 @@
         {
           "downloads": 91769849,
           "day": "2026-12-15"
+        },
+        {
+          "downloads": 91434094,
+          "day": "2026-12-16"
         }
       ],
       "source": "npm",

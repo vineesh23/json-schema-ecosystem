@@ -89,7 +89,7 @@
 
 <header>
   <h1>JSON Schema <span>Ecosystem</span> Observability</h1>
-  <p class="updated">Last updated: Fri, 18 Dec 2026 11:45:40 GMT</p>
+  <p class="updated">Last updated: Sat, 19 Dec 2026 11:13:30 GMT</p>
 </header>
 
 <div class="grid">
@@ -97,7 +97,7 @@
   <!-- KPI stat cards -->
   <div class="card col-3">
     <p class="card-title">AJV Weekly Downloads</p>
-    <p class="stat-value">583.2M</p>
+    <p class="stat-value">579.8M</p>
     <p class="stat-label">npm • last 7 days</p>
   </div>
   <div class="card col-3">
@@ -173,7 +173,7 @@ function merge(a, b) { return JSON.parse(JSON.stringify(Object.assign({}, a, b, 
 
 // 1. 30-day trend
 const ajvTrend  = [{"downloads":94953925,"day":"2026-11-18"},{"downloads":92943445,"day":"2026-11-19"},{"downloads":82477217,"day":"2026-11-20"},{"downloads":46141746,"day":"2026-11-21"},{"downloads":44353121,"day":"2026-11-22"},{"downloads":88024071,"day":"2026-11-23"},{"downloads":93099508,"day":"2026-11-24"},{"downloads":88094400,"day":"2026-11-25"},{"downloads":78289829,"day":"2026-11-26"},{"downloads":69788679,"day":"2026-11-27"},{"downloads":42790421,"day":"2026-11-28"},{"downloads":43349422,"day":"2026-11-29"},{"downloads":88913953,"day":"2026-11-30"},{"downloads":101309044,"day":"2026-12-01"},{"downloads":97100250,"day":"2026-12-02"},{"downloads":96909939,"day":"2026-12-03"},{"downloads":88302909,"day":"2026-12-04"},{"downloads":48364471,"day":"2026-12-05"},{"downloads":48225852,"day":"2026-12-06"},{"downloads":94219382,"day":"2026-12-07"},{"downloads":96791299,"day":"2026-12-08"},{"downloads":98441036,"day":"2026-12-09"},{"downloads":98268402,"day":"2026-12-10"},{"downloads":88416769,"day":"2026-12-11"},{"downloads":50571150,"day":"2026-12-12"},{"downloads":49138971,"day":"2026-12-13"},{"downloads":96655893,"day":"2026-12-14"},{"downloads":100579822,"day":"2026-12-15"},{"downloads":99612939,"day":"2026-12-16"},{"downloads":96805319,"day":"2026-12-17"}];
-const zodTrend  = [{"downloads":79745652,"day":"2026-11-18"},{"downloads":77698964,"day":"2026-11-19"},{"downloads":70679253,"day":"2026-11-20"},{"downloads":44440312,"day":"2026-11-21"},{"downloads":42408645,"day":"2026-11-22"},{"downloads":73766637,"day":"2026-11-23"},{"downloads":78823295,"day":"2026-11-24"},{"downloads":74982075,"day":"2026-11-25"},{"downloads":65887296,"day":"2026-11-26"},{"downloads":58215571,"day":"2026-11-27"},{"downloads":40819475,"day":"2026-11-28"},{"downloads":41192681,"day":"2026-11-29"},{"downloads":72211725,"day":"2026-11-30"},{"downloads":81368221,"day":"2026-12-01"},{"downloads":78843395,"day":"2026-12-02"},{"downloads":79205167,"day":"2026-12-03"},{"downloads":72683803,"day":"2026-12-04"},{"downloads":44872816,"day":"2026-12-05"},{"downloads":44845756,"day":"2026-12-06"},{"downloads":75594785,"day":"2026-12-07"},{"downloads":78590362,"day":"2026-12-08"},{"downloads":80317423,"day":"2026-12-09"},{"downloads":80006999,"day":"2026-12-10"},{"downloads":73207776,"day":"2026-12-11"},{"downloads":48035347,"day":"2026-12-12"},{"downloads":45803550,"day":"2026-12-13"},{"downloads":85834083,"day":"2026-12-14"},{"downloads":91769849,"day":"2026-12-15"},{"downloads":91434094,"day":"2026-12-16"},{"downloads":90765139,"day":"2026-12-17"}];
+const zodTrend  = [{"downloads":77698964,"day":"2026-11-19"},{"downloads":70679253,"day":"2026-11-20"},{"downloads":44440312,"day":"2026-11-21"},{"downloads":42408645,"day":"2026-11-22"},{"downloads":73766637,"day":"2026-11-23"},{"downloads":78823295,"day":"2026-11-24"},{"downloads":74982075,"day":"2026-11-25"},{"downloads":65887296,"day":"2026-11-26"},{"downloads":58215571,"day":"2026-11-27"},{"downloads":40819475,"day":"2026-11-28"},{"downloads":41192681,"day":"2026-11-29"},{"downloads":72211725,"day":"2026-11-30"},{"downloads":81368221,"day":"2026-12-01"},{"downloads":78843395,"day":"2026-12-02"},{"downloads":79205167,"day":"2026-12-03"},{"downloads":72683803,"day":"2026-12-04"},{"downloads":44872816,"day":"2026-12-05"},{"downloads":44845756,"day":"2026-12-06"},{"downloads":75594785,"day":"2026-12-07"},{"downloads":78590362,"day":"2026-12-08"},{"downloads":80317423,"day":"2026-12-09"},{"downloads":80006999,"day":"2026-12-10"},{"downloads":73207776,"day":"2026-12-11"},{"downloads":48035347,"day":"2026-12-12"},{"downloads":45803550,"day":"2026-12-13"},{"downloads":85834083,"day":"2026-12-14"},{"downloads":91769849,"day":"2026-12-15"},{"downloads":91434094,"day":"2026-12-16"},{"downloads":90765139,"day":"2026-12-17"},{"downloads":74533095,"day":"2026-12-18"}];
 const trendLabels = ajvTrend.map(d => d.day);
 new Chart(document.getElementById('trendChart'), {
   type: 'line',
@@ -194,7 +194,7 @@ new Chart(document.getElementById('trendChart'), {
 });
 
 // 2. Market share
-const validators = [{"label":"AJV","value":583243946,"color":"#e06c75"},{"label":"Zod","value":516091698,"color":"#61afef"},{"label":"Yup","value":18194475,"color":"#e5c07b"},{"label":"Joi","value":36775923,"color":"#56b6c2"},{"label":"jsonschema","value":9141629,"color":"#98c379"},{"label":"@cfworker/json-schema","value":0,"color":"#c678dd"}];
+const validators = [{"label":"AJV","value":579838277,"color":"#e06c75"},{"label":"Zod","value":528175157,"color":"#61afef"},{"label":"Yup","value":18192227,"color":"#e5c07b"},{"label":"Joi","value":36808272,"color":"#56b6c2"},{"label":"jsonschema","value":9154592,"color":"#98c379"},{"label":"@cfworker/json-schema","value":0,"color":"#c678dd"}];
 new Chart(document.getElementById('marketChart'), {
   type: 'bar',
   data: {
@@ -214,7 +214,7 @@ new Chart(document.getElementById('pypiChart'), {
   type: 'doughnut',
   data: {
     labels: ['jsonschema', 'Pydantic', 'fastjsonschema'],
-    datasets: [{ data: [186648429, 308258562, 35053613],
+    datasets: [{ data: [186720570, 308144601, 35037570],
       backgroundColor: ['#306998cc','#4caf50cc','#ff9800cc'],
       borderColor: ['#306998','#4caf50','#ff9800'], borderWidth: 1 }]
   },
@@ -227,7 +227,7 @@ new Chart(document.getElementById('githubChart'), {
   data: {
     labels: ['spec stars', 'spec forks', 'spec issues', 'ajv stars', 'ajv issues'],
     datasets: [{ label: 'Count',
-      data: [5258, 492, 90, 14904, 433],
+      data: [5259, 493, 91, 14904, 435],
       backgroundColor: ['#3fb950cc','#58a6ffcc','#f85149cc','#e06c75cc','#f85149cc'],
       borderColor:     ['#3fb950',  '#58a6ff',  '#f85149',  '#e06c75',  '#f85149'  ],
       borderWidth: 1 }]

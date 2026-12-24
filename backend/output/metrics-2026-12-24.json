@@ -1,0 +1,396 @@
+{
+  "timestamp": "2026-12-24T12:57:01.032Z",
+  "schemaVersion": "2.0.0",
+  "metrics": [
+    {
+      "name": "npm_weekly_ajv",
+      "value": 573521177,
+      "source": "npm",
+      "category": "validator_market_share",
+      "description": "Weekly npm downloads — AJV"
+    },
+    {
+      "name": "npm_weekly_jsonschema",
+      "value": 8438536,
+      "source": "npm",
+      "category": "validator_market_share",
+      "description": "Weekly npm downloads — jsonschema (npm)"
+    },
+    {
+      "name": "npm_weekly_zod",
+      "value": 492505422,
+      "source": "npm",
+      "category": "validator_market_share",
+      "description": "Weekly npm downloads — Zod"
+    },
+    {
+      "name": "npm_weekly_yup",
+      "value": 16680880,
+      "source": "npm",
+      "category": "validator_market_share",
+      "description": "Weekly npm downloads — Yup"
+    },
+    {
+      "name": "npm_weekly__cfworker_json-schema",
+      "value": 20854049,
+      "source": "npm",
+      "category": "validator_market_share",
+      "description": "Weekly npm downloads — @cfworker/json-schema"
+    },
+    {
+      "name": "npm_weekly_joi",
+      "value": 34807383,
+      "source": "npm",
+      "category": "validator_market_share",
+      "description": "Weekly npm downloads — Joi"
+    },
+    {
+      "name": "pypi_weekly_jsonschema",
+      "value": 189296280,
+      "source": "pypi",
+      "category": "cross_language_adoption",
+      "description": "Weekly PyPI downloads — jsonschema (PyPI)"
+    },
+    {
+      "name": "pypi_weekly_pydantic",
+      "value": 314493364,
+      "source": "pypi",
+      "category": "cross_language_adoption",
+      "description": "Weekly PyPI downloads — Pydantic"
+    },
+    {
+      "name": "pypi_weekly_fastjsonschema",
+      "value": 30455381,
+      "source": "pypi",
+      "category": "cross_language_adoption",
+      "description": "Weekly PyPI downloads — fastjsonschema (PyPI)"
+    },
+    {
+      "name": "github_stats_json_schema_spec",
+      "value": {
+        "stars": 5271,
+        "openIssues": 92,
+        "forks": 498,
+        "watchers": 106
+      },
+      "source": "github",
+      "category": "community_health",
+      "description": "GitHub stats for json-schema-spec"
+    },
+    {
+      "name": "github_stats_JSON_Schema_Test_Suite",
+      "value": {
+        "stars": 765,
+        "openIssues": 83,
+        "forks": 361,
+        "watchers": 40
+      },
+      "source": "github",
+      "category": "community_health",
+      "description": "GitHub stats for test-suite"
+    },
+    {
+      "name": "github_stats_ajv",
+      "value": {
+        "stars": 14912,
+        "openIssues": 447,
+        "forks": 1096,
+        "watchers": 108
+      },
+      "source": "github",
+      "category": "community_health",
+      "description": "GitHub stats for ajv"
+    },
+    {
+      "name": "github_topic_json_schema",
+      "value": 6425,
+      "source": "github",
+      "category": "community_health",
+      "description": "GitHub repos tagged with topic \"json-schema\""
+    },
+    {
+      "name": "github_topic_jsonschema",
+      "value": 487,
+      "source": "github",
+      "category": "community_health",
+      "description": "GitHub repos tagged with topic \"jsonschema\""
+    },
+    {
+      "name": "stackoverflow_json_schema",
+      "value": 0,
+      "source": "stackoverflow",
+      "category": "community_support",
+      "description": "Stack Overflow question count for tag \"json-schema\""
+    },
+    {
+      "name": "stackoverflow_jsonschema",
+      "value": 3563,
+      "source": "stackoverflow",
+      "category": "community_support",
+      "description": "Stack Overflow question count for tag \"jsonschema\""
+    },
+    {
+      "name": "stackoverflow_ajv",
+      "value": 393,
+      "source": "stackoverflow",
+      "category": "community_support",
+      "description": "Stack Overflow question count for tag \"ajv\""
+    },
+    {
+      "name": "ajv_30day_trend",
+      "value": [
+        {
+          "downloads": 93099508,
+          "day": "2026-11-24"
+        },
+        {
+          "downloads": 88094400,
+          "day": "2026-11-25"
+        },
+        {
+          "downloads": 78289829,
+          "day": "2026-11-26"
+        },
+        {
+          "downloads": 69788679,
+          "day": "2026-11-27"
+        },
+        {
+          "downloads": 42790421,
+          "day": "2026-11-28"
+        },
+        {
+          "downloads": 43349422,
+          "day": "2026-11-29"
+        },
+        {
+          "downloads": 88913953,
+          "day": "2026-11-30"
+        },
+        {
+          "downloads": 101309044,
+          "day": "2026-12-01"
+        },
+        {
+          "downloads": 97100250,
+          "day": "2026-12-02"
+        },
+        {
+          "downloads": 96909939,
+          "day": "2026-12-03"
+        },
+        {
+          "downloads": 88302909,
+          "day": "2026-12-04"
+        },
+        {
+          "downloads": 48364471,
+          "day": "2026-12-05"
+        },
+        {
+          "downloads": 48225852,
+          "day": "2026-12-06"
+        },
+        {
+          "downloads": 94219382,
+          "day": "2026-12-07"
+        },
+        {
+          "downloads": 96791299,
+          "day": "2026-12-08"
+        },
+        {
+          "downloads": 98441036,
+          "day": "2026-12-09"
+        },
+        {
+          "downloads": 98268402,
+          "day": "2026-12-10"
+        },
+        {
+          "downloads": 88416769,
+          "day": "2026-12-11"
+        },
+        {
+          "downloads": 50571150,
+          "day": "2026-12-12"
+        },
+        {
+          "downloads": 49138971,
+          "day": "2026-12-13"
+        },
+        {
+          "downloads": 96655893,
+          "day": "2026-12-14"
+        },
+        {
+          "downloads": 100579822,
+          "day": "2026-12-15"
+        },
+        {
+          "downloads": 99612939,
+          "day": "2026-12-16"
+        },
+        {
+          "downloads": 96805319,
+          "day": "2026-12-17"
+        },
+        {
+          "downloads": 86474183,
+          "day": "2026-12-18"
+        },
+        {
+          "downloads": 48708710,
+          "day": "2026-12-19"
+        },
+        {
+          "downloads": 47519522,
+          "day": "2026-12-20"
+        },
+        {
+          "downloads": 89751153,
+          "day": "2026-12-21"
+        },
+        {
+          "downloads": 104240659,
+          "day": "2026-12-22"
+        },
+        {
+          "downloads": 100021631,
+          "day": "2026-12-23"
+        }
+      ],
+      "source": "npm",
+      "category": "historical_trend",
+      "description": "AJV daily download counts for last 30 days"
+    },
+    {
+      "name": "zod_30day_trend",
+      "value": [
+        {
+          "downloads": 78823295,
+          "day": "2026-11-24"
+        },
+        {
+          "downloads": 74982075,
+          "day": "2026-11-25"
+        },
+        {
+          "downloads": 65887296,
+          "day": "2026-11-26"
+        },
+        {
+          "downloads": 58215571,
+          "day": "2026-11-27"
+        },
+        {
+          "downloads": 40819475,
+          "day": "2026-11-28"
+        },
+        {
+          "downloads": 41192681,
+          "day": "2026-11-29"
+        },
+        {
+          "downloads": 72211725,
+          "day": "2026-11-30"
+        },
+        {
+          "downloads": 81368221,
+          "day": "2026-12-01"
+        },
+        {
+          "downloads": 78843395,
+          "day": "2026-12-02"
+        },
+        {
+          "downloads": 79205167,
+          "day": "2026-12-03"
+        },
+        {
+          "downloads": 72683803,
+          "day": "2026-12-04"
+        },
+        {
+          "downloads": 44872816,
+          "day": "2026-12-05"
+        },
+        {
+          "downloads": 44845756,
+          "day": "2026-12-06"
+        },
+        {
+          "downloads": 75594785,
+          "day": "2026-12-07"
+        },
+        {
+          "downloads": 78590362,
+          "day": "2026-12-08"
+        },
+        {
+          "downloads": 80317423,
+          "day": "2026-12-09"
+        },
+        {
+          "downloads": 80006999,
+          "day": "2026-12-10"
+        },
+        {
+          "downloads": 73207776,
+          "day": "2026-12-11"
+        },
+        {
+          "downloads": 48035347,
+          "day": "2026-12-12"
+        },
+        {
+          "downloads": 45803550,
+          "day": "2026-12-13"
+        },
+        {
+          "downloads": 85834083,
+          "day": "2026-12-14"
+        },
+        {
+          "downloads": 91769849,
+          "day": "2026-12-15"
+        },
+        {
+          "downloads": 91434094,
+          "day": "2026-12-16"
+        },
+        {
+          "downloads": 90765139,
+          "day": "2026-12-17"
+        },
+        {
+          "downloads": 74533095,
+          "day": "2026-12-18"
+        },
+        {
+          "downloads": 43705093,
+          "day": "2026-12-19"
+        },
+        {
+          "downloads": 43564910,
+          "day": "2026-12-20"
+        },
+        {
+          "downloads": 72978738,
+          "day": "2026-12-21"
+        },
+        {
+          "downloads": 84556080,
+          "day": "2026-12-22"
+        },
+        {
+          "downloads": 82402367,
+          "day": "2026-12-23"
+        }
+      ],
+      "source": "npm",
+      "category": "historical_trend",
+      "description": "Zod daily download counts for last 30 days"
+    }
+  ]
+}
